@@ -1,0 +1,44 @@
+{
+    "books": [
+        {
+            "id": "B001",
+            "title": "The Great Gatsby",
+            "author": "F. Scott Fitzgerald",
+            "genre": "Classic",
+            "available": true,
+            "borrowed_by": null
+        },
+        {
+            "id": "B002",
+            "title": "1984",
+            "author": "George Orwell",
+            "genre": "Dystopian",
+            "available": true,
+            "borrowed_by": null
+        },
+        {
+            "id": "B003",
+            "title": "Python Crash Course",
+            "author": "Eric Matthes",
+            "genre": "Education",
+            "available": true,
+            "borrowed_by": null
+        }
+    ],
+    "members": [
+        {
+            "id": "M001",
+            "name": "Alice",
+            "age": "25",
+            "contact": "alice@example.com",
+            "borrowed_books": []
+        },
+        {
+            "id": "M002",
+            "name": "Bob",
+            "age": "30",
+            "contact": "bob@example.com",
+            "borrowed_books": []
+        }
+    ]
+}
